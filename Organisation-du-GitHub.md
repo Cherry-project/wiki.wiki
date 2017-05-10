@@ -1,15 +1,15 @@
 ## Repository overview
 The Cherry-project GitHub is made up of the following sub-projects :
 * **cherryApp**
-<br/>TODO
+<br/>Android app to be used with Cherry
 * **controller**
-<br/>TODO
+<br/>Orchestrator that drive the robot
 * **robot**
-<br/>TODO
+<br/>Embed code in the robot
 * **website**
-<br/>TODO
+<br/>Website part of the Cherry project
 * **wiki**
-<br/>TODO
+<br/>Doc and HowTo's
 
 ## Teams overview
 Three teams currently contribute to the Cherry project :
@@ -35,7 +35,7 @@ Three teams currently contribute to the Cherry project :
 * Once development and tests are done, one should merge their work on the forked sub-projects.
 
 ### Merging
-* TODO
-* TODO
-* TODO
-* TODO
+* The sprint review is the time for the product owner to validate the added features ;
+* The team that developed the validated feature must do a push request toward the Cherry-project GitHub ; 
+* The PRIMA team will accept the push request ;
+* The team that did the push request must assist the PRIMA team in case merging generate conflicts.
