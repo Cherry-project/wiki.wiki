@@ -1,5 +1,5 @@
 # Server
-Cloud controller written in java & spring using Gradle
+The Controller is a Java application using a Tomcat server encapsulated in Spring Boot Application using Gradle for dependencies.
 
 ## Installation
 
@@ -23,7 +23,7 @@ Done !
 
 ### Eclipse or Spring (under windows or linux)
 Equivalent of gradle build :
-- File / import / Gradle / Existing  Gradle Project / Next / Add root directory server / Finish
+- File / import / Gradle / Existing Gradle Project / Next / Add root directory server / Finish
 - To build a new version in build.gradle change 
 ```
 jar {
@@ -38,6 +38,12 @@ To run the project :
 - right click on project 
 - run as java application 
 - choose Cherry.application(NOT tomcat !)
+Or with shortcut :
+- Select the root folder of the project
+- Ctrl + Alt + X 
+- Just release on the right bottom you will see a list of options
+- Then type C
+- Choose Cherry Application
 
 Be careful to stop the server to avoid address already in use
 Done !!
@@ -75,7 +81,11 @@ That's it !!
 
 - Possibility for the app to forbid others to make a request on the chosen robot
 
-### Possibility to deploy the server over internet by allowing robots to connect to the controller via SSH port forwarding
+- Stop the current running primitive
+
+### Possibility to deploy the server over internet 
+
+- Robots can be connected to the controller via SSH port forwarding
 
 - Double tunnel communication between the server and the robots using ssh -R and ssh -L
 
