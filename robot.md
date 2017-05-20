@@ -1,4 +1,5 @@
 # Robot Poppy [link](https://github.com/Cherry-project/robot)
+![](https://github.com/Cherry-project/wiki/wiki/assets/poppy.png)
 Robot poppy-torso written in python, offering a rest api & primitives to be used by the controller (cloud server)
 
 1. <a href="#user-content-req">Requirements</a>
@@ -36,7 +37,7 @@ $ python
 ```
 - Then install needed depedencies for cherry to import
 
-
+***
 <a id="user-content-usage"></a>
 ## Usage
 > -i is a wizard option that allow you to start the code in interactive mode => usefull for debug
@@ -103,11 +104,12 @@ $ ./startuplocal.sh
 $ ./startupssh.sh
 ```
 
+***
 <a id="user-content-vrep"></a>
 ## Vrep
 > NEED DOC
 
-
+***
 <a id="user-content-notation"></a>
 ## NOTATION MOUVEMENTS ROBOTS
 
@@ -136,7 +138,7 @@ liste des primitives de parole du robot.
 ##### motion_
 liste des primitives de mouvement perpetuel
 
-
+***
 <a id="user-content-primitives"></a>
 ## Primitives
 
@@ -205,6 +207,8 @@ liste des primitives de mouvement perpetuel
 ├── motion_torso_idle
 
 ```
+
+***
 <a id="user-content-api"></a>
 ## API 
 
