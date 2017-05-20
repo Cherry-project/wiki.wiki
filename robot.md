@@ -4,6 +4,8 @@ Robot poppy-torso written in python, offering a rest api & primitives to be used
 1. <a href="#user-content-req">Requirements</a>
 1. <a href="#user-content-install">Installation</a>
 1. <a href="#user-content-usage">Usage</a>
+1. <a href="#user-content-vrep">vrep</a>
+1. <a href="#user-content-notation">Notation</a>
 1. <a href="#user-content-primitives">Primitives</a>
 1. <a href="#user-content-api">API</a>
 
@@ -101,31 +103,10 @@ $ ./startuplocal.sh
 $ ./startupssh.sh
 ```
 
-<a id="user-content-api"></a>
-## API 
+<a id="user-content-vrep"></a>
+## Vrep
+> NEED DOC
 
-### Our implementation
-
->COMING SOOM !
-
-### Official [source](https://github.com/poppy-project/pypot/blob/master/REST-APIs.md)
-
-|  | HTTP | JSON | Example of answer |
-|-----------------------------------|:-------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------:|
-| Get the primitives list | GET /primitive/list.json | {"robot": {"get_primitives_list": ""}} | {'primitives': ["stand_up", "sit", "head_tracking"]} |
-| Get the running primitives list | GET /primitive/running/list.json | {"robot": {"get_running_primitives_list": ""}} | {'primitives': ["head_tracking"]} |
-| Start a primitive | GET /primitive/\<prim>/start.json | {"robot": {"start_primitive": {"primitive": "<prim>"}}} | {} |
-| Stop a primitive | GET /primitive/\<prim>/stop.json | {"robot": {"stop_primitive": {"primitive": "<prim>"}}} | {} |
-| Pause a primitive | GET /primitive/\<prim>/pause.json | {"robot": {"pause_primitive": {"primitive": "<prim>"}}} | {} |
-| Resume a primitive | GET /primitive/\<prim>/resume.json | {"robot": {"resume_primitive": {"primitive": "<prim>"}}} | {} |
-| Get the primitive properties list | GET /primitive/\<prim>/property/list.json | {"robot": {"get_primitive_properties_list": {"primitive": "<prim>"}}} | {"property": ["filter", "smooth"]} |
-| Get a primitive property value | GET /primitive/\<prim>/property/<prop> | {"robot": {"get_primitive_property": {"primitive": "<prim>", "property": "<prop>"}}} | {"sin.amp": 30.0} |
-| Set a primitive property value | POST /primitive/\<prim>/property/<prop>/value.json | {"robot": {"set_primitive_property": {"primitive": "<prim>", "property": "<prop>", "args": {"arg1": "val1", "arg2": "val2", "...": "..."}}}} | {} |
-| Get the primitive methods list | GET /primitive/\<prim>/method/list.json | {"robot": {"get_primitive_methods_list": {"primitive": "<prim>"}}} | {"methods": ["get_tracked_faces", "start", "stop", "pause", "resume"]} |
-| Call a method of a primitive | POST /primitive/\<prim>/method/\<meth>/args.json | {"robot": {"call_primitive_method": {"primitive": "<prim>", "method": "<meth>", "args": {"arg1": "val1", "arg2": "val2", "...": "..."}}}} |  |
-
-<a id="user-content-primitives"></a>
-## Primitives
 
 <a id="user-content-notation"></a>
 ## NOTATION MOUVEMENTS ROBOTS
@@ -152,4 +133,93 @@ liste des mouvements de dance plus complexes
 Liste des positions simple que le robot peut atteindre
 ##### say_
 liste des primitives de parole du robot.
+##### motion_
+liste des primitives de mouvement perpetuel
 
+
+<a id="user-content-primitives"></a>
+## Primitives
+
+### Behaves
+```
+├── behave_applause2
+├── behave_applause
+├── behave_biceps
+├── behave_brice_nice
+├── behave_clean
+├── behave_dabhard
+├── behave_dableft
+├── behave_dabright
+├── behave_dabsimple
+├── behave_eat
+├── behave_grisou
+├── behave_handsdown
+├── behave_hands_up
+├── behave_handsup
+├── behave_harden
+├── behave_hello
+├── behave_kiss
+├── behave_love
+├── behave_macarena2
+├── behave_macarena
+├── behave_nope
+├── behave_open
+├── behave_plane
+├── behave_presentationl
+├── behave_presentationr
+├── behave_punch
+├── behave_question
+├── behave_round
+├── behave_showlr
+├── behave_shy
+├── behave_sleep
+├── behave_usain_left
+├── behave_wave
+```
+
+### Dance
+```
+├── dance_crazy
+├── dance_handsup
+├── dance_lr
+├── dance_open
+├── dance_point
+├── dance_showlr
+├── dance_snoop
+├── dance_speedlr
+```
+
+### Say
+```
+├── say_fr
+├── say_en
+├── say_es
+├── say_de
+
+```
+
+### motion
+```
+├── motion_head_idle
+├── motion_upper_body_idle
+├── motion_torso_idle
+
+```
+<a id="user-content-api"></a>
+## API 
+
+### Official [source](https://github.com/poppy-project/pypot/blob/master/REST-APIs.md)
+
+|  | HTTP | JSON | Example of answer |
+|-----------------------------------|:-------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------:|
+| Get the primitives list | GET /primitive/list.json | {"robot": {"get_primitives_list": ""}} | {'primitives': ["stand_up", "sit", "head_tracking"]} |
+| Get the running primitives list | GET /primitive/running/list.json | {"robot": {"get_running_primitives_list": ""}} | {'primitives': ["head_tracking"]} |
+| Start a primitive | GET /primitive/\<prim>/start.json | {"robot": {"start_primitive": {"primitive": "<prim>"}}} | {} |
+| Stop a primitive | GET /primitive/\<prim>/stop.json | {"robot": {"stop_primitive": {"primitive": "<prim>"}}} | {} |
+| Pause a primitive | GET /primitive/\<prim>/pause.json | {"robot": {"pause_primitive": {"primitive": "<prim>"}}} | {} |
+| Resume a primitive | GET /primitive/\<prim>/resume.json | {"robot": {"resume_primitive": {"primitive": "<prim>"}}} | {} |
+| Get the primitive properties list | GET /primitive/\<prim>/property/list.json | {"robot": {"get_primitive_properties_list": {"primitive": "<prim>"}}} | {"property": ["filter", "smooth"]} |
+| Get a primitive property value | GET /primitive/\<prim>/property/<prop> | {"robot": {"get_primitive_property": {"primitive": "<prim>", "property": "<prop>"}}} | {"sin.amp": 30.0} |
+| Set a primitive property value | POST /primitive/\<prim>/property/<prop>/value.json | {"robot": {"set_primitive_property": {"primitive": "<prim>", "property": "<prop>", "args": {"arg1": "val1", "arg2": "val2", "...": "..."}}}} | {} |
+| Get the primitive methods list | GET /primitive/\<prim>/method/list.json | {"robot": {"get_primitive_methods_list": {"primitive": "<prim>"}}} | {"methods": ["get_tracked_faces", "start", "stop", "pause", "resume"]} |
+| Call a method of a primitive | POST /primitive/\<prim>/method/\<meth>/args.json | {"robot": {"call_primitive_method": {"primitive": "<prim>", "method": "<meth>", "args": {"arg1": "val1", "arg2": "val2", "...": "..."}}}} |  |
