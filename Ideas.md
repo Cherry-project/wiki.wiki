@@ -4,8 +4,8 @@
 # Robot
 
 - Teach him full choregraphy
-- Maintain all the motor
-- One robot arm is not weel mounted -> need to change that ! but be careful it's the robot with the arms at the same height because we change the config ....
+- Maintain and repair the motors
+- One robot arm is not well mounted -> need to change that ! but be careful it's the robot with the arms at the same height because we change the config...
 - Create a python packages installation script
 - Find a better voice
 - Teach him how to sing
