@@ -1,5 +1,4 @@
 # Table of content 
-***
 ## Introduction
 * [What is the Cherry project](Intro)
 * [Project Overview](Overview)
