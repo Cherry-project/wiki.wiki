@@ -20,7 +20,7 @@ the robot will be able to chat with the child, offer to play games or do exercis
 This project has been originally backed by a non profit association Prima, an information technology consulting company Sogeti and the engineering school ENSEIRB-MATMECA . The Prima association being the final client of the project. 
 Prima mission is to offer the PrimaKid environment allowing children to safely surf on approved websites. Messaging, games, digital space work, children can maintain a connection with the outside world, have fun and learn from their hospital room. In addition, the Cherry project is expected to go further than the existing solutions in order to bring a new dimension to the Prima environment.
 
-<a id="user-content-purpose"></a>
+<a id="user-content-problem"></a>
 ## What Problem Does Cherry Solve?
 + Children loneliness.
 + The lack of interaction.

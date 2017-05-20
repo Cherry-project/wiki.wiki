@@ -1,3 +1,5 @@
+# Project Overview
+***
 ## Repository overview
 The Cherry-project GitHub is made up of the following sub-projects :
 * **cherryApp**

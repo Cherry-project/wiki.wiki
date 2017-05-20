@@ -1,5 +1,11 @@
-## Workinhg method
-
+# How to Contribute?
+***
+1. <a href="#user-content-what">What Is Cherry?</a>
+1. <a href="#user-content-purpose">What Is Cherry For?</a>
+1. <a href="#user-content-problem">What Problem Does Cherry Solve?</a>
+1. <a href="#user-content-principles">What Design Principles Underlie Cherry?</a>
+***
+## First step
 ### _Initial task_
 * Both development teams must gather and merge their code for the **controller** and the **robot** sub-projects
 
@@ -17,6 +23,7 @@
 * The team that developed the validated feature must do a push request toward the Cherry-project GitHub ; 
 * The PRIMA team will accept the push request ;
 * The team that did the push request must assist the PRIMA team in case merging generate conflicts.
+
 
 # Git Branch Tuto [Git Branching](https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
 - It's easier and safe to branch only on your local and merge on local. And don't push your branch on remote github.
