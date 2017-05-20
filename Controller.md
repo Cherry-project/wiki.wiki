@@ -34,10 +34,12 @@ jar {
 - And in Window / Show View / Gradle / Gradle Tasks
 - In Gradle Task View / server / build / right click on build / Run Gralde Tasks
 - And the new version is in build/libs
+
 To run the project : 
 - right click on project 
 - run as java application 
 - choose Cherry.application(NOT tomcat !)
+
 Or with shortcut :
 - Select the root folder of the project
 - Ctrl + Alt + X 
