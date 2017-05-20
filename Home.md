@@ -7,11 +7,12 @@ To help us contribute, do not hesitate to join our [discussion topic] (https://f
 
 # Wiki features
 * [What is the Cherry project](Intro)
-* [Project Overview](Vision)
-* [How to Contribute](#user-content-what)
-* [The Robot](Speech)
-* [The Controller](Architecture)
-* [The Website/database/backoffice](Other modules)
-* [The mobile Application](Architecture)
-* [Ideas and Future development]()
+* [Project Overview](Overview)
+* [How to Contribute](Contribute)
+* [The Robot](Robot)
+* [The Controller](Controller)
+* [The Website/database/backoffice](Website)
+* [The mobile Application](MobileApplication)
+* [Ideas and Future development](Ideas)
+* [Credits](Credits)
 
