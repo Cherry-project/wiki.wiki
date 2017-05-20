@@ -1,4 +1,4 @@
-## Where a the robot in the school ?
+## Where is the robot in the school ?
 - At the fablab, new buiding second floor in the middle.
 - In a red locker, The fablab responsible has the key 
 
