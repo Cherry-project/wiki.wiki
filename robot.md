@@ -13,6 +13,8 @@ Robot poppy-torso written in python, offering a rest api & primitives to be used
 1. Python version 2.7
 1. Root access
 
+###### IMPORTANT : use tabulation for a better code presentation :bowtie:
+
 <a id="user-content-install"></a>
 ## Installation
 
@@ -23,35 +25,6 @@ Robot poppy-torso written in python, offering a rest api & primitives to be used
 #### On windows -> not fully tested
 - Before installing poppy-torso, install all basic anaconda package on an admin command prompt (also execut pip install on admin) with :
 - conda install numpy scipy notebook jupyter matplotlib
-
-### Python depedencies
-
-```
-- backports-abc==0.5
-- bottle==0.12.13
-- certifi==2017.1.23
-- enum34==1.1.6
-- gTTS==1.1.8
-- gTTS-token==1.1.1
-- gyp==0.1
-- ikpy==2.2.3
-- mpmath==0.19
-- numpy==1.12.1
-- poppy-creature==2.0.0
-- poppy-torso==1.1.5
-- pygame==1.9.3
-- pypot==3.0.2
-- pyserial==3.3
-- pyttsx==1.1
-- pyzmq==16.0.2
-- requests==2.13.0
-- scipy==0.19.0
-- singledispatch==3.4.0.3
-- six==1.10.0
-- sympy==1.0
-- tornado==4.4.3
-- zmq==0.0.0
-```
 
 ### Any other depedencies (working on a cleaner way)
 - cd poppy/
@@ -67,6 +40,9 @@ $ python
 > -i is a wizard option that allow you to start the code in interactive mode => usefull for debug
 
 > CTRL+Z is the best way to kill the python process
+
+> You need both an internet connection and the robot to be plugged in your computer 
+
 
 ### Local, robot only
 
@@ -116,11 +92,16 @@ $ sudo python
 [Follow this tuto !](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/)
 
 ### Local
+```
+$ ./startuplocal.sh
+```
 
+### ssh
+```
+$ ./startupssh.sh
+```
 
-
-
-
+<a id="user-content-api"></a>
 ## API 
 
 ### Our implementation
@@ -143,91 +124,32 @@ $ sudo python
 | Get the primitive methods list | GET /primitive/\<prim>/method/list.json | {"robot": {"get_primitive_methods_list": {"primitive": "<prim>"}}} | {"methods": ["get_tracked_faces", "start", "stop", "pause", "resume"]} |
 | Call a method of a primitive | POST /primitive/\<prim>/method/\<meth>/args.json | {"robot": {"call_primitive_method": {"primitive": "<prim>", "method": "<meth>", "args": {"arg1": "val1", "arg2": "val2", "...": "..."}}}} |  |
 
-## Folder Tree
+<a id="user-content-primitives"></a>
+## Primitives
 
-```
-.
-├── attach_primitive.py 
-├── attach_primitive.pyc
-├── cherry.py
-├── cherry.pyc
-├── config
-│   ├── conf.json
-│   └── torso.json
-├── moves
-│   ├── behave_applause.move
-│   ├── behave_clean.move
-│   ├── behave_dabhard.move
-│   ├── behave_dabsimple.move
-│   ├── behave_eat.move
-│   ├── behave_grisou.move
-│   ├── behave_handsdown.move
-│   ├── behave_handsup.move
-│   ├── behave_harden.move
-│   ├── behave_hello.move
-│   ├── behave_kiss.move
-│   ├── behave_love.move
-│   ├── behave_nope.move
-│   ├── behave_open.move
-│   ├── behave_plane.move
-│   ├── behave_presentationl.move
-│   ├── behave_presentationr.move
-│   ├── behave_punch.move
-│   ├── behave_round.move
-│   ├── behave_showlr.move
-│   ├── behave_shy.move
-│   ├── behave_sleep.move
-│   ├── dance_crazy.move
-│   ├── dance_handsup.move
-│   ├── dance_lr.move
-│   ├── dance_open.move
-│   ├── dance_point.move
-│   ├── dance_showlr.move
-│   ├── dance_snoop.move
-│   ├── dance_speedlr.move
-│   ├── __init__.py
-│   └── __init__.pyc
-├── primitives
-│   ├── idle.py
-│   ├── idle.pyc
-│   ├── __init__.py
-│   ├── __init__.pyc
-│   ├── movePlayer.py
-│   ├── movePlayer.pyc
-│   ├── off.py
-│   ├── off.pyc
-│   ├── rest.py
-│   └── rest.pyc
-├── README.md
-├── speak.py
-├── speak.pyc
-├── startup.py
-├── tmp
-│   └── temp.mp3
-├── voice.py
-└── voice.pyc
-# NOTATION MOUVEMENTS ROBOTS
+<a id="user-content-notation"></a>
+## NOTATION MOUVEMENTS ROBOTS
 
-# Usage
+### Usage
 On definit le nom de chaque primitives explicitemanet afin qu'elles puissent etre integrer facilement a l'application:
 
-## Communication
+### Communication
 Le serveur fait une requete sur l'api du robot /primitive/list.json
 puis le serveur les met a disposition sur l'URL /app/prmitives **???**
 
-## Primitives 
-#### behave_
+### Primitives 
+##### behave_
 Liste des comportements simple
-#### dance_
+##### dance_
 liste des primitives disponibles pour la chorégraphie de l'app
-#### dance_celebration_
+##### dance_celebration_
 liste des celebrations disponibles
-##### dance_basic_
+###### dance_basic_
 liste des mouvements de dance de base
-##### dance_complex_
+###### dance_complex_
 liste des mouvements de dance plus complexes
-#### position_
+##### position_
 Liste des positions simple que le robot peut atteindre
-#### say_
+##### say_
 liste des primitives de parole du robot.
 
