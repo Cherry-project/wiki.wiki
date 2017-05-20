@@ -11,7 +11,8 @@ To help us contribute, do not hesitate to join our [discussion topic] (https://f
 * [The Robot](Robot)
 * [The Controller](Controller)
 * [The Website/database/backoffice](Website)
-* [The mobile Application](MobileApplication)
+* [The mobile Application](App)
 * [Ideas and Future development](Ideas)
+* [FAQ](FAQ)
 * [Credits](Credits)
 

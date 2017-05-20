@@ -1,20 +1,26 @@
-# Robot Poppy [repo](https://github.com/Cherry-project/robot)
+# Robot Poppy [link](https://github.com/Cherry-project/robot)
 Robot poppy-torso written in python, offering a rest api & primitives to be used by the controller (cloud server)
 
-1. <a href="#user-content-req">Synchronization process</a>
-1. <a href="#user-content-install">Main Process</a>
-1. <a href="#user-content-usage">Git Tutorial</a>
-1. <a href="#user-content-primitives">Git Tutorial</a>
-1. <a href="#user-content-api">Git Tutorial</a>
+1. <a href="#user-content-req">Requirements</a>
+1. <a href="#user-content-install">Installation</a>
+1. <a href="#user-content-usage">Usage</a>
+1. <a href="#user-content-primitives">Primitives</a>
+1. <a href="#user-content-api">API</a>
 
-
+<a id="user-content-req"></a>
 ## Requirements 
+1. Ubuntu > 14.04 
+1. Python version 2.7
+1. Root access
+
+<a id="user-content-install"></a>
 ## Installation
 
 ### Poppy [Installation doc](https://docs.poppy-project.org/en/installation/install-poppy-softwares.html)
 - pip install poppy-torso --user -U
+- pip install pypot 
 
-#### On windows
+#### On windows -> not fully tested
 - Before installing poppy-torso, install all basic anaconda package on an admin command prompt (also execut pip install on admin) with :
 - conda install numpy scipy notebook jupyter matplotlib
 
@@ -55,9 +61,24 @@ $ python
 ```
 - Then install needed depedencies for cherry to import
 
-## Usage
 
-1. cd poppy/
+<a id="user-content-usage"></a>
+## Usage
+> -i is a wizard option that allow you to start the code in interactive mode => usefull for debug
+
+> CTRL+Z is the best way to kill the python process
+
+### Local, robot only
+
+```
+$ sudo python -i stetup.py
+>>> Cherry.exit()
+>>> robot.<move_primitive>.start()
+>>> robot.<say_primitive>.start(text="some text")
+```
+
+
+### Local, robot and controller
 
 ### Basic
 ```
@@ -88,6 +109,17 @@ $ sudo python
 >>> Cherry.exit()
 
 ```
+
+
+## SSH mode activated 
+
+[Follow this tuto !](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/)
+
+### Local
+
+
+
+
 
 ## API 
 
