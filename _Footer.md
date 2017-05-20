@@ -3,3 +3,7 @@
 
 **Sponsors** : 
 [Aquitaine Robotics](http://www.aquitaine-robotics.com/) | [Region Nouvelle-Aquitaine](https://www.nouvelle-aquitaine.fr/) | [Bordeaux Métropole](http://www.bordeaux-metropole.fr/)
+
+
+**License** : 
+GNU GENERAL PUBLIC LICENSE V3
