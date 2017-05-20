@@ -1,6 +1,6 @@
 # Table of content 
-
-* [# What is the Cherry project](Intro)
+***
+* [What is the Cherry project](Intro)
 * [Project Overview](Overview)
 * [How to Contribute](Contribute)
 * [The Robot](Robot)
