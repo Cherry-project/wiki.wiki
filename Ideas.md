@@ -1,6 +1,9 @@
 # Ideas and Future Dev
 
 ***
+# Robot
+
+***
 ## Controller
 ### Add mongodb to spring project with gradle [Tutorial Page](https://examples.javacodegeeks.com/enterprise-java/spring/spring-data-mongodb-example/)
 

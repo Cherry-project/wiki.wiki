@@ -1,6 +1,8 @@
 # Robot Poppy [link](https://github.com/Cherry-project/robot)
-![](https://github.com/Cherry-project/wiki/wiki/assets/poppy.png)
 Robot poppy-torso written in python, offering a rest api & primitives to be used by the controller (cloud server)
+    
+![](https://github.com/Cherry-project/wiki/wiki/assets/poppy.png)
+
 
 1. <a href="#user-content-req">Requirements</a>
 1. <a href="#user-content-install">Installation</a>
