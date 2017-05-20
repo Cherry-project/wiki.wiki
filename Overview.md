@@ -5,7 +5,7 @@ The Cherry-project GitHub is made up of the following sub-projects :
 
 * [CherryApp](https://github.com/Cherry-project/cherryApp)
 An IOS/Android compatible mobile app source code.
-* [Controller](https://github.com/Cherry-project/controller)
+* [The Controller](https://github.com/Cherry-project/controller)
 The Bandmaster. A java based server to control them all.
 * [Robot](https://github.com/Cherry-project/robot)
 Robot Embed source code
