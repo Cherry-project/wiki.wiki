@@ -1,10 +1,15 @@
-# Robot Poppy
+# Robot Poppy [repo](https://github.com/Cherry-project/robot)
 Robot poppy-torso written in python, offering a rest api & primitives to be used by the controller (cloud server)
 
-## Installation
+1. <a href="#user-content-req">Synchronization process</a>
+1. <a href="#user-content-install">Main Process</a>
+1. <a href="#user-content-usage">Git Tutorial</a>
+1. <a href="#user-content-primitives">Git Tutorial</a>
+1. <a href="#user-content-api">Git Tutorial</a>
 
-### Anaconda 2 [Download](https://www.continuum.io/downloads)
-- Install anaconda for **python 2.7** (Poppy python dev version)
+
+## Requirements 
+## Installation
 
 ### Poppy [Installation doc](https://docs.poppy-project.org/en/installation/install-poppy-softwares.html)
 - pip install poppy-torso --user -U

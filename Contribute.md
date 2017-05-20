@@ -29,11 +29,11 @@
 * The PRIMA team will accept the push request ;
 * The team that did the push request must assist the PRIMA team in case merging generate conflicts.
 
+***
 <a id="user-content-tuto"></a>
 ## Git Branch Tuto [Git Branching](https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
 - It's easier and safe to branch only on your local and merge on local. And don't push your branch on remote github.
 
-***
 ### Create your branch for commit on a specific directory
 - Example I want to commit on server
 - `git branch server`

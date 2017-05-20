@@ -1,6 +1,7 @@
 # Table of content 
 ***
-## Introduction
+## Introduction 
+* [Home](Home)
 * [What is the Cherry project](Intro)
 * [Project Overview](Overview)
 * [How to Contribute](Contribute)
