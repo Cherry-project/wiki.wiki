@@ -2,19 +2,20 @@
 
 ## Repository overview
 The Cherry-project GitHub is made up of the following sub-projects :
+
 * [CherryApp](https://github.com/Cherry-project/cherryApp)
-Androidpp to be used with Cherry
+An IOS/Android compatible mobile app source code.
 * [Controller](https://github.com/Cherry-project/controller)
-Orchestrator that drive the robot
+The Bandmaster. A java based server to control them all.
 * [Robot](https://github.com/Cherry-project/robot)
 Robot Embed source code
 * [RobotOld](https://github.com/Cherry-project/robotOld)
 Old robot Embed source code
 >Need to be deleted. 
 
-* [website](https://github.com/Cherry-project/website)
-Backoffice of the Cherry project
-* [wiki](https://github.com/Cherry-project/wiki)
+* [The Website/Backoffice](https://github.com/Cherry-project/website)
+Backoffice of the Cherry project.   => New
+* [Wiki](https://github.com/Cherry-project/wiki)
 Doc and HowTo's
 
 ## Teams overview
