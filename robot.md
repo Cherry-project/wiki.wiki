@@ -48,6 +48,13 @@ $ python
 
 > You need both an internet connection and the robot to be plugged in your computer 
 
+### Teach him !
+```
+$ sudo python -i stetup.py
+>>> Cherry.exit()
+>>> Cherry.learn()
+```
+Restart the robot and then Tadaaa ! Poppy learn a new move !
 
 ### Local, robot only
 

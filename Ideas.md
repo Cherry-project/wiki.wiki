@@ -3,6 +3,14 @@
 ***
 # Robot
 
+- Teach him full choregraphy
+- Maintain all the motor
+- One robot arm is not weel mounted -> need to change that ! but be careful it's the robot with the arms at the same height because we change the config ....
+- Create a python packages installation script
+- Find a better voice
+- Teach him how to sing
+
+
 ***
 ## Controller
 ### Add mongodb to spring project with gradle [Tutorial Page](https://examples.javacodegeeks.com/enterprise-java/spring/spring-data-mongodb-example/)
