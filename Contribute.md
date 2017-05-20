@@ -1,3 +1,23 @@
+## Workinhg method
+
+### _Initial task_
+* Both development teams must gather and merge their code for the **controller** and the **robot** sub-projects
+
+### _Init local repository_
+* Both development teams should fork the **controller** and the **robot** sub-projects into one repository
+<br/>This repository will act as a team-specific _master_
+
+### Daily work
+* Both development teams work on their forked sub-projects (branch, pull, commit push, merge, _etc._) ;
+* Developing a new feature often means creating a new branch ;
+* Once development and tests are done, one should merge their work on the forked sub-projects.
+
+### Merging
+* The sprint review is the time for the product owner to validate the added features ;
+* The team that developed the validated feature must do a push request toward the Cherry-project GitHub ; 
+* The PRIMA team will accept the push request ;
+* The team that did the push request must assist the PRIMA team in case merging generate conflicts.
+
 # Git Branch Tuto [Git Branching](https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
 - It's easier and safe to branch only on your local and merge on local. And don't push your branch on remote github.
 

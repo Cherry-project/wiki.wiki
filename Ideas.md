@@ -22,7 +22,7 @@ classpath("org.springframework.boot:spring-boot-gradle-plugin:1.5.2.RELEASE")
 
 
 - Add in depedencies
-```	
+``` 
 compile("org.springframework.boot:spring-boot-starter-data-mongodb")
 testCompile("org.springframework.boot:spring-boot-starter-test")
 ```
@@ -52,14 +52,14 @@ testCompile("org.springframework.boot:spring-boot-starter-test")
     
     <!-- Configure the Mongo Server -->    
      <bean id="mongo" class="org.springframework.data.mongodb.core.MongoFactoryBean">
-		<property name="host" value="localhost" />
-		<property name="port" value="27017"/>
-		<!-- Same ip and port as mongobd running app -->
-	 </bean>
-	  <bean id="mongoTemplate" class="org.springframework.data.mongodb.core.MongoTemplate">
-	    <constructor-arg ref="mongo"/>
-	    <constructor-arg name="databaseName" value="your-database-name"/>
-	  </bean>
+        <property name="host" value="localhost" />
+        <property name="port" value="27017"/>
+        <!-- Same ip and port as mongobd running app -->
+     </bean>
+      <bean id="mongoTemplate" class="org.springframework.data.mongodb.core.MongoTemplate">
+        <constructor-arg ref="mongo"/>
+        <constructor-arg name="databaseName" value="your-database-name"/>
+      </bean>
     <mongo:repositories base-package="package-where-user.java-&-userCollection.java-is"></mongo:repositories>
 </beans>
 ```
@@ -82,11 +82,11 @@ public class Application {
 ```
 @Document(collection="user")
 public class User {
-	@Id
-	protected Long userId;
-	@PersistenceConstructor
+    @Id
+    protected Long userId;
+    @PersistenceConstructor
     public User(Long userId, ...){
-    	...
+        ...
     }
 }
 ```
@@ -99,10 +99,10 @@ public class User {
 public interface UserCollection extends CrudRepository<User, Long> {
 //public interface PersonRepository extends PagingAndSortingRepository<Person, Long> {
 
-	@Query("{'lastname' : ?0}")
-	public Iterable<User> searchByLastName(String userLastName);
+    @Query("{'lastname' : ?0}")
+    public Iterable<User> searchByLastName(String userLastName);
 
-	//Any type of search in the dataBase can be implements here
+    //Any type of search in the dataBase can be implements here
 
 }
 ```
@@ -112,7 +112,7 @@ public interface UserCollection extends CrudRepository<User, Long> {
 ```
 ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("file:spring-conf.xml");
 UserCollection userCollection = context.getBean(UserCollection.class);
-			
+            
 Iterable<User> userList = userCollection.findAll();
 String out = "Users List :\n";
 for (User u : userList){

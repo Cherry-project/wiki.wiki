@@ -8,4 +8,5 @@
 * [The Website/database/backoffice](Website)
 * [The mobile Application](MobileApplication)
 * [Ideas and Future development](Ideas)
+* [FAQ](FAQ)
 * [Credits](Credits)
