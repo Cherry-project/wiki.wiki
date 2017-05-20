@@ -1,4 +1,4 @@
-![](https://github.com/wiki/wiki/assets/cherry.png).
+![](https://github.com/Cherry-project/wiki/wiki/assets/cherry.png)
 
 For any question you can create an issue at the following link [https://github.com/Cherry-project/wiki/issues](github.com/Cherry-project/wiki/issues).
 
