@@ -1,10 +1,10 @@
 # How to Contribute?
-***
+
 1. <a href="#user-content-what">What Is Cherry?</a>
 1. <a href="#user-content-purpose">What Is Cherry For?</a>
 1. <a href="#user-content-problem">What Problem Does Cherry Solve?</a>
 1. <a href="#user-content-principles">What Design Principles Underlie Cherry?</a>
-***
+
 ## First step
 ### _Initial task_
 * Both development teams must gather and merge their code for the **controller** and the **robot** sub-projects
