@@ -7,6 +7,7 @@ To help us contribute, do not hesitate to join our [discussion topic] (https://f
 # Wiki features
 * [What is the Cherry project](Intro)
 * [Project Overview](Overview)
+* [Presentation](Presentation)
 * [How to Contribute](Contribute)
 * [The Robot](Robot)
 * [The Controller](Controller)
