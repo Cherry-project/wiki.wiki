@@ -89,11 +89,7 @@ That's it !!
 
 - Robots can be connected to the controller via SSH port forwarding
 
-- Double tunnel communication between the server and the robots using ssh -R and ssh -L
-
-### END POINTS
-
-COMMING SOON !!! 
+- Double tunnel communication between the server and the robots using ssh -R and ssh -L 
 
 # Swagger JSON
 This is a swagger JSON built by the [swagger-codegen](https://github.com/swagger-api/swagger-codegen) project.
